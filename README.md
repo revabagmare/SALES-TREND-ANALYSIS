@@ -1,0 +1,1 @@
+This project is a comprehensive Sales Trend Analysis using Python pandas, NumPy for data wrangling Matplotlib and Seaborn for data visualization. It explores sales data to uncover patterns, clean and transform raw datasets, and visualize key business insights. Key Objective was to perform exploratory data analysis (EDA) to identify sales trends .
